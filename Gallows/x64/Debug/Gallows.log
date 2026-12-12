@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Timer.h(25,10): warning C4244: 'initializing': conversion from '_Rep' to 'int', possible loss of data
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Timer.h(25,10): warning C4244:         with
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Timer.h(25,10): warning C4244:         [
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Timer.h(25,10): warning C4244:             _Rep=double
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Timer.h(25,10): warning C4244:         ]
+  (compiling source file 'main.cpp')
+  
+C:\Users\Professional\source\repos\Homework\ExaminationTasks\Gallows\Hangman.h(25,164): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Gallows.vcxproj -> C:\Users\Professional\source\repos\Homework\ExaminationTasks\x64\Debug\Gallows.exe

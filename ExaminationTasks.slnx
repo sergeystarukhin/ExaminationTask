@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gallows/Gallows.vcxproj" Id="3e405440-fd83-491a-82a9-27350def2a66" />
+</Solution>

@@ -1,0 +1,9 @@
+compass
+telescope
+elephant
+crocodile
+giraffe
+guitar
+programmer
+teacher
+hangman
